@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="48" viewBox="0 0 290 48" role="img" aria-label="Email"><title>Email</title><style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.p{animation:p .5s cubic-bezier(.2,.9,.3,1) backwards}
+.d{animation:d .55s cubic-bezier(.3,1.5,.5,1) backwards}
+.f{animation:f .5s ease-out backwards}
+.s{animation:s .4s cubic-bezier(.3,1.5,.5,1) backwards;transform-box:fill-box;transform-origin:center}
+.c{transform:scaleX(0);transform-box:fill-box;transform-origin:100% 50%;animation:c .6s backwards}
+.w{animation:w 4s ease-in-out infinite}
+.k{animation:k 1.2s steps(1) infinite}
+@keyframes p{from{opacity:0;transform:translateY(-36px)}}
+@keyframes d{from{opacity:0;transform:translateY(-24px)}}
+@keyframes f{from{opacity:0}}
+@keyframes s{from{opacity:0;transform:scale(.2)}}
+@keyframes c{from{transform:scaleX(1)}}
+@keyframes w{50%{opacity:.62}}
+@keyframes k{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x=".5" y=".5" width="289" height="47" rx="10" fill="#0a0a0c" stroke="#22222a"/><rect x="18" y="18" width="12" height="12" fill="#ff6473" class="s" style="animation-delay:0.3s"/><text x="40" y="30" font-size="17" fill="#e6e6ea" font-weight="600" class="f" style="animation-delay:0.3s">Email</text></svg>
